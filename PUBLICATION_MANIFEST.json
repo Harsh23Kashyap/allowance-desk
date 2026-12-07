@@ -1,0 +1,31 @@
+{
+  "scope": "Explicit public derivative; excludes source acquisitions, correspondence, private execution history and screenshots",
+  "files": {
+    ".github/workflows/pages.yml": "d520b7996bc43eb3cbbd74415037e97bd5dce7e8629653b6b43c217d1c00bd65",
+    "FINDINGS.md": "c59573e868ac2452e0080d003944bb52b2dcc98ccf826ad5cd33f6d0ce419c05",
+    "LICENSE": "1569586c389171d91787d154fcc61fda7f884812ebc9854855e683850a124724",
+    "NOTICE.md": "68439935c046e375395281eb4afcfdf59df887df06242d6f217e055be8f8511b",
+    "PROTOCOL.md": "787868266373d3a55571b606223dfb46cebe49a29e0ba89e5add00ef7d978881",
+    "QUALITY.md": "d39e303d90469f816d1f5ac388eac886fb89d8711be831e19536966fa3029628",
+    "README.md": "4ca2924e404ac82dd67991c01c3a83dff31d8267a0bf3c8f0e889c26652f81b0",
+    "SOURCES.md": "2aedd8fe15be21557a2070d4b4dc8b05e6dcf95af1819d0b5eb7163b70b72b3f",
+    "analysis/prospective-seal.json": "8b2bcd935c53364a95555f4083f39fd333724ad8ea1e9d365dfefe238398c951",
+    "analysis/replay.json": "9bd66ff4c5a40e1767ffe159b3bff1823589ec22d00b7fc237cec316b21080b6",
+    "analysis/run.json": "cc34ec45c2448994dee3d1fd62602bc44c5aff3112a077f5554210585a526be0",
+    "analysis/staged-release-scan.json": "691882a4027a1ece68ee1d502ff4037ae40cdf12de7189f825617e3a804d9526",
+    "build.py": "c7948439c50132b70c7419b83c2b717c0d16dc7a4615807ffe7f7c0819ec0069",
+    "check.py": "18a99161d984df3ccb0669c98d6f9d740ccbde1a5c22bc6f3beb8a53aa859828",
+    "environment.json": "f3de0a8e87bb0bed2ba718443f891a9f899eab7ef2362a5b1a2977045ef70a33",
+    "inputs.json": "5181f7e0259d082378aa99fd181e3a80246b70ef320bb59e8a05a3db3a55584e",
+    "results/independent-check.json": "9932f214fba1f9ead31d106e4a02fbe98f3c99cdd5acfb8542bc0b1f60dd46fd",
+    "results/study.json": "7b940dc2763a9c9fa8ddc58548343f8f10472340b4f2cae5a928c4357039c29b",
+    "results/summary.json": "3662714447506e85beb3ed4ad5cb20f5b719478f88b7766338fde3380fbb7cc4",
+    "run.py": "43b547f4090f9b5e0dc5466cb0782a7dde9a95006f9bca2e9d8397d91e70dd1b",
+    "wait_for_artifact.py": "09a93b9229fc24c12dc1af2f491efe763ba3f2a4ad3188c97fd3e5d72b94258b",
+    "website/404.html": "bc32662f16ada74d2cb6b0dc11dd3063213a80200760e26c049342c3efbe95fa",
+    "website/app.0963a2ac749dd273.js": "0963a2ac749dd273f7b5d2529642964ab6b23945d83a149d12c0f183e060a3c8",
+    "website/app.js": "0963a2ac749dd273f7b5d2529642964ab6b23945d83a149d12c0f183e060a3c8",
+    "website/index.html": "faadabb26eb6f72db3b4f959f626ac51b0423bfcc42874898a163d1667c9659c",
+    "website/study.json": "7b940dc2763a9c9fa8ddc58548343f8f10472340b4f2cae5a928c4357039c29b"
+  }
+}

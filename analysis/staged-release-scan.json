@@ -1,0 +1,13 @@
+{
+  "stage": "Actual staged allowlist blobs before first commit/push",
+  "files": 25,
+  "patterns": [
+    "private_key",
+    "github_token",
+    "fine_token",
+    "aws_key",
+    "sk_key"
+  ],
+  "hits": [],
+  "limits": "Five credential patterns; not a universal absence proof"
+}
