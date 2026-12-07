@@ -1,0 +1,66 @@
+{
+  "memory_mib": 128,
+  "cap_requests": 10000000,
+  "allowance_requests": 1000000,
+  "allowance_gbs": 400000,
+  "request_usd": "0.0000002",
+  "gbs_usd": "0.0000166667",
+  "durations": [
+    {
+      "id": "baseline",
+      "reported_ms": "1000"
+    },
+    {
+      "id": "table2-10",
+      "reported_ms": "4557.69"
+    },
+    {
+      "id": "table2-50",
+      "reported_ms": "1002.35"
+    },
+    {
+      "id": "table2-100",
+      "reported_ms": "1863.76"
+    },
+    {
+      "id": "table2-200",
+      "reported_ms": "720.85"
+    }
+  ],
+  "request_background": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1000000
+    ],
+    [
+      1000000,
+      2000000
+    ]
+  ],
+  "compute_background": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      400000
+    ],
+    [
+      400000,
+      800000
+    ]
+  ],
+  "budgets_usd": [
+    "0.27",
+    "3.41",
+    "9.28"
+  ],
+  "paper_requests_ceiling": 2338886,
+  "paper_vps_usd": "3.14",
+  "scope": "Illustrative shared-allowance model; no actual account or bill data"
+}

@@ -1,0 +1,6 @@
+{
+  "PROTOCOL.md": "787868266373d3a55571b606223dfb46cebe49a29e0ba89e5add00ef7d978881",
+  "inputs.json": "5181f7e0259d082378aa99fd181e3a80246b70ef320bb59e8a05a3db3a55584e",
+  "sealed_utc": "2026-12-07T20:08:59.090215+00:00",
+  "stage": "Before runner/checker implementation and scoring; published source results already read"
+}
