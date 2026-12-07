@@ -1,0 +1,8 @@
+{
+  "python": "3.14.7",
+  "dependencies": "Python standard library",
+  "models": "none",
+  "cloud_resources": "none",
+  "data": "Published numeric parameters and authored intervals",
+  "fresh_environment_reproduction": false
+}
