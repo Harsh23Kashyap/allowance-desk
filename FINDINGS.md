@@ -1,0 +1,13 @@
+# Shared allowances change an admission limit
+
+The study reconstructs CensorLess’s displayed single-proxy monthly request-and-duration amount as $0.2677772, rounding to $0.27. Adding the paper’s separate $3.14 VPS amount gives $3.4077772, rounding to $3.41. This uses the paper’s displayed approximate request count rounded up to an integer; it does not reconstruct a cloud invoice or exactly infer request counts from rounded traffic units.
+
+Across 135 authored scenarios, an optimistic admission limit computed at the lower background-consumption corner exceeds its budget at the upper corner in 75 cases. A limit planned at the upper corner breaches zero budgets; the no-allowance gross-price control also breaches zero. The robust plan admits more requests than the gross-price control in 75 cases. No plan reaches the fixed ten-million-request cap.
+
+The largest optimistic overspend is exactly 8583349839473/1250000000000 modeled USD, about $6.86668. This is a finite model result, not an observed bill increase. The paper already discusses duration-sensitive costs; no missing-cost or billing-error claim is made about the authors.
+
+The extension calculates incremental charges after background work, rather than reusing a fresh full allowance independently for each workload. Worst-case planning uses the upper background corner. An independent piecewise-linear inverse checks all 135 cases, 405 limits, 1,620 corner costs, next-integer maximality certificates and 30 null controls. Four planted corruptions are rejected. A clean same-environment replay is byte-identical. Raw evidence SHA256: `7b940dc2763a9c9fa8ddc58548343f8f10472340b4f2cae5a928c4357039c29b`.
+
+Durations are deterministic scenarios based on the paper’s baseline and Table 2 means, with the means rounded up once. Those means do not bound real invocation tails or recover individually rounded billing durations. The safety statement covers only background-consumption uncertainty in the stated model. Memory is fixed at128 MiB. The extension fixes an illustrative x86-example duration rate; the source artifact recommends ARM64, and no cross-architecture performance or bill equivalence is claimed.
+
+The model excludes transfers, streaming fees, storage beyond default, logs, ECR, controller/operator resources, retries, VPS, tax and discounts. Budget values taken from the paper are numeric anchors, not matched service or privacy comparisons. No cloud resources, proxies, model processes, source code, website probes or original experiments were executed. No fresh-environment reproduction, current pricing entitlement, actual deployment guarantee or novel cost method is claimed.

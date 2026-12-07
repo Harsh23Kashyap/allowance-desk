@@ -1,0 +1,33 @@
+{
+  "cases": 135,
+  "plans": 405,
+  "corners": 1620,
+  "baseline": {
+    "integer_requests": 2338886,
+    "modeled_charge": [
+      669443,
+      2500000
+    ],
+    "with_vps": [
+      8519443,
+      2500000
+    ],
+    "rounded_charge": "0.27",
+    "rounded_with_vps": "3.41"
+  },
+  "unsafe": {
+    "optimistic": 75,
+    "robust": 0,
+    "gross": 0
+  },
+  "maximum_optimistic_overspend": [
+    8583349839473,
+    1250000000000
+  ],
+  "robust_admits_more_than_gross": 75,
+  "capped": {
+    "optimistic": 0,
+    "robust": 0,
+    "gross": 0
+  }
+}

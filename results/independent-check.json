@@ -1,0 +1,14 @@
+{
+  "cases": 135,
+  "plans": 405,
+  "corner_checks": 1620,
+  "null_checks": 30,
+  "mutants_rejected": [
+    "source_input",
+    "admitted_count",
+    "corner_charge",
+    "missing_case"
+  ],
+  "raw_sha256": "7b940dc2763a9c9fa8ddc58548343f8f10472340b4f2cae5a928c4357039c29b",
+  "independent_method": "Piecewise-linear inverse, no runner import"
+}
